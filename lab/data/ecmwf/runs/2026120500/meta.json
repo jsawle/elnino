@@ -1,0 +1,47 @@
+{
+ "run": "2026-12-05T00:00Z",
+ "decoder": "1.1",
+ "files": {
+  "ifs-ens": "https://data.ecmwf.int/forecasts/20261205/00z/ifs/0p25/enfo/20261205000000-360h-enfo-tf.bufr",
+  "aifs-ens": "https://data.ecmwf.int/forecasts/20261205/00z/aifs-ens/0p25/enfo/20261205000000-360h-enfo-tf.bufr"
+ },
+ "developing": 64,
+ "storms": [
+  {
+   "id": "04S",
+   "name": "BERTRAND",
+   "basin": "S",
+   "n": {
+    "ifs-ens": 51,
+    "aifs-ens": 51
+   },
+   "start": [
+    -5.08,
+    86.61
+   ],
+   "file": "runs/2026120500/04S.json",
+   "kb": 115,
+   "wx": "wx/2026120500/04S/meta.json"
+  },
+  {
+   "id": "06P",
+   "name": "XAVIER",
+   "basin": "P",
+   "n": {
+    "ifs-ens": 41,
+    "aifs-ens": 44
+   },
+   "start": [
+    -11.32,
+    170.01
+   ],
+   "file": "runs/2026120500/06P.json",
+   "kb": 52,
+   "wx": "wx/2026120500/06P/meta.json"
+  }
+ ],
+ "wx": {
+  "version": "1.0",
+  "storms": 2
+ }
+}
