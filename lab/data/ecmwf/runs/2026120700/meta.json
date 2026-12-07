@@ -1,0 +1,31 @@
+{
+ "run": "2026-12-07T00:00Z",
+ "decoder": "1.1",
+ "files": {
+  "ifs-ens": "https://data.ecmwf.int/forecasts/20261207/00z/ifs/0p25/enfo/20261207000000-360h-enfo-tf.bufr",
+  "aifs-ens": "https://data.ecmwf.int/forecasts/20261207/00z/aifs-ens/0p25/enfo/20261207000000-360h-enfo-tf.bufr"
+ },
+ "developing": 58,
+ "storms": [
+  {
+   "id": "05S",
+   "name": "BERTRAND",
+   "basin": "S",
+   "n": {
+    "ifs-ens": 51,
+    "aifs-ens": 51
+   },
+   "start": [
+    -4.59,
+    83.4
+   ],
+   "file": "runs/2026120700/05S.json",
+   "kb": 106,
+   "wx": "wx/2026120700/05S/meta.json"
+  }
+ ],
+ "wx": {
+  "version": "1.0",
+  "storms": 1
+ }
+}
