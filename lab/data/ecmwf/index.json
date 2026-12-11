@@ -1,8 +1,48 @@
 {
  "decoder": "1.1",
- "updated": "2026-12-10T18:31Z",
- "latest": "2026121000",
+ "updated": "2026-12-11T10:58Z",
+ "latest": "2026121100",
  "runs": [
+  {
+   "id": "2026121100",
+   "run": "2026-12-11T00:00Z",
+   "decoder": "1.1",
+   "developing": 66,
+   "storms": [
+    {
+     "id": "04S",
+     "name": "BERTRAND",
+     "basin": "S",
+     "n": {
+      "ifs-ens": 51,
+      "aifs-ens": 51
+     },
+     "start": [
+      -9.03,
+      76.74
+     ],
+     "file": "runs/2026121100/04S.json",
+     "kb": 64,
+     "wx": "wx/2026121100/04S/meta.json"
+    },
+    {
+     "id": "06B",
+     "name": "KAANI",
+     "basin": "B",
+     "n": {
+      "ifs-ens": 46,
+      "aifs-ens": 49
+     },
+     "start": [
+      1.89,
+      73.19
+     ],
+     "file": "runs/2026121100/06B.json",
+     "kb": 32,
+     "wx": "wx/2026121100/06B/meta.json"
+    }
+   ]
+  },
   {
    "id": "2026121000",
    "run": "2026-12-10T00:00Z",
@@ -234,56 +274,16 @@
      "wx": "wx/2026120700/05S/meta.json"
     }
    ]
-  },
-  {
-   "id": "2026120612",
-   "run": "2026-12-06T12:00Z",
-   "decoder": "1.1",
-   "developing": 63,
-   "storms": [
-    {
-     "id": "04S",
-     "name": "BERTRAND",
-     "basin": "S",
-     "n": {
-      "ifs-ens": 51,
-      "aifs-ens": 51
-     },
-     "start": [
-      -4.74,
-      84.0
-     ],
-     "file": "runs/2026120612/04S.json",
-     "kb": 109,
-     "wx": "wx/2026120612/04S/meta.json"
-    },
-    {
-     "id": "40W",
-     "name": "40W",
-     "basin": "W",
-     "n": {
-      "ifs-ens": 3,
-      "aifs-ens": 2
-     },
-     "start": [
-      14.73,
-      110.97
-     ],
-     "file": "runs/2026120612/40W.json",
-     "kb": 1,
-     "wx": "wx/2026120612/40W/meta.json"
-    }
-   ]
   }
  ],
  "status": {
-  "checked": "2026-12-10T18:28Z",
+  "checked": "2026-12-11T10:56Z",
   "ok": true,
-  "message": "Newest run 2026121000 processed",
-  "wx": "Weather maps for run 2026121000: 2 of 2 storms"
+  "message": "Newest run 2026121100 processed",
+  "wx": "Weather maps for run 2026121100: 2 of 2 storms"
  },
  "wx": {
-  "run": "2026121000",
+  "run": "2026121100",
   "version": "1.0",
   "base": "https://raw.githubusercontent.com/jsawle/elnino/lab-weather/"
  },
