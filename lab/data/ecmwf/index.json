@@ -1,8 +1,48 @@
 {
  "decoder": "1.1",
- "updated": "2026-12-12T22:27Z",
- "latest": "2026121212",
+ "updated": "2026-12-13T13:36Z",
+ "latest": "2026121300",
  "runs": [
+  {
+   "id": "2026121300",
+   "run": "2026-12-13T00:00Z",
+   "decoder": "1.1",
+   "developing": 60,
+   "storms": [
+    {
+     "id": "07P",
+     "name": "YANI",
+     "basin": "P",
+     "n": {
+      "ifs-ens": 51,
+      "aifs-ens": 51
+     },
+     "start": [
+      -8.37,
+      -168.27
+     ],
+     "file": "runs/2026121300/07P.json",
+     "kb": 99,
+     "wx": "wx/2026121300/07P/meta.json"
+    },
+    {
+     "id": "04S",
+     "name": "BERTRAND",
+     "basin": "S",
+     "n": {
+      "ifs-ens": 51,
+      "aifs-ens": 51
+     },
+     "start": [
+      -13.6,
+      69.64
+     ],
+     "file": "runs/2026121300/04S.json",
+     "kb": 49,
+     "wx": "wx/2026121300/04S/meta.json"
+    }
+   ]
+  },
   {
    "id": "2026121212",
    "run": "2026-12-12T12:00Z",
@@ -282,40 +322,16 @@
      "wx": "wx/2026120812/04S/meta.json"
     }
    ]
-  },
-  {
-   "id": "2026120800",
-   "run": "2026-12-08T00:00Z",
-   "decoder": "1.1",
-   "developing": 59,
-   "storms": [
-    {
-     "id": "04S",
-     "name": "BERTRAND",
-     "basin": "S",
-     "n": {
-      "ifs-ens": 51,
-      "aifs-ens": 51
-     },
-     "start": [
-      -5.97,
-      82.21
-     ],
-     "file": "runs/2026120800/04S.json",
-     "kb": 96,
-     "wx": "wx/2026120800/04S/meta.json"
-    }
-   ]
   }
  ],
  "status": {
-  "checked": "2026-12-12T22:23Z",
+  "checked": "2026-12-13T13:34Z",
   "ok": true,
-  "message": "Newest run 2026121212 processed",
-  "wx": "Weather maps for run 2026121212: 2 of 2 storms"
+  "message": "Newest run 2026121300 processed",
+  "wx": "Weather maps for run 2026121300: 2 of 2 storms"
  },
  "wx": {
-  "run": "2026121212",
+  "run": "2026121300",
   "version": "1.0",
   "base": "https://raw.githubusercontent.com/jsawle/elnino/lab-weather/"
  },
