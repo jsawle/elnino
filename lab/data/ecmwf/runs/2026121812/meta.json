@@ -1,0 +1,13 @@
+{
+ "run": "2026-12-18T12:00Z",
+ "decoder": "1.1",
+ "files": {
+  "ifs-ens": "https://ecmwf-forecasts.s3.eu-central-1.amazonaws.com/20261218/12z/ifs/0p25/enfo/20261218120000-360h-enfo-tf.bufr"
+ },
+ "developing": 54,
+ "storms": [],
+ "wx": {
+  "version": "1.0",
+  "storms": 0
+ }
+}
