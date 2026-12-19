@@ -1,8 +1,15 @@
 {
  "decoder": "1.1",
- "updated": "2026-12-19T09:23Z",
- "latest": "2026121900",
+ "updated": "2026-12-19T23:55Z",
+ "latest": "2026121912",
  "runs": [
+  {
+   "id": "2026121912",
+   "run": "2026-12-19T12:00Z",
+   "decoder": "1.1",
+   "developing": 60,
+   "storms": []
+  },
   {
    "id": "2026121900",
    "run": "2026-12-19T00:00Z",
@@ -150,56 +157,16 @@
      "wx": "wx/2026121600/07P/meta.json"
     }
    ]
-  },
-  {
-   "id": "2026121512",
-   "run": "2026-12-15T12:00Z",
-   "decoder": "1.1",
-   "developing": 68,
-   "storms": [
-    {
-     "id": "04S",
-     "name": "BERTRAND",
-     "basin": "S",
-     "n": {
-      "ifs-ens": 51,
-      "aifs-ens": 51
-     },
-     "start": [
-      -20.44,
-      67.48
-     ],
-     "file": "runs/2026121512/04S.json",
-     "kb": 28,
-     "wx": "wx/2026121512/04S/meta.json"
-    },
-    {
-     "id": "07P",
-     "name": "YANI",
-     "basin": "P",
-     "n": {
-      "ifs-ens": 51,
-      "aifs-ens": 51
-     },
-     "start": [
-      -11.68,
-      -165.82
-     ],
-     "file": "runs/2026121512/07P.json",
-     "kb": 86,
-     "wx": "wx/2026121512/07P/meta.json"
-    }
-   ]
   }
  ],
  "status": {
-  "checked": "2026-12-19T09:22Z",
+  "checked": "2026-12-19T23:55Z",
   "ok": true,
-  "message": "Newest run 2026121900 processed",
-  "wx": "Weather maps for run 2026121900: 0 of 0 storms"
+  "message": "Newest run 2026121912 processed",
+  "wx": "Weather maps for run 2026121912: 0 of 0 storms"
  },
  "wx": {
-  "run": "2026121900",
+  "run": "2026121912",
   "version": "1.0",
   "base": "https://raw.githubusercontent.com/jsawle/elnino/lab-weather/"
  },
