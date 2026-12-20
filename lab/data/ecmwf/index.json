@@ -1,8 +1,31 @@
 {
  "decoder": "1.1",
- "updated": "2026-12-20T12:42Z",
- "latest": "2026122000",
+ "updated": "2026-12-20T19:23Z",
+ "latest": "2026122012",
  "runs": [
+  {
+   "id": "2026122012",
+   "run": "2026-12-20T12:00Z",
+   "decoder": "1.1",
+   "developing": 58,
+   "storms": [
+    {
+     "id": "07P",
+     "name": "YANI",
+     "basin": "P",
+     "n": {
+      "ifs-ens": 26,
+      "aifs-ens": 32
+     },
+     "start": [
+      -10.7,
+      -161.79
+     ],
+     "file": "runs/2026122012/07P.json",
+     "kb": 33
+    }
+   ]
+  },
   {
    "id": "2026122000",
    "run": "2026-12-20T00:00Z",
@@ -101,59 +124,15 @@
      "wx": "wx/2026121700/05S/meta.json"
     }
    ]
-  },
-  {
-   "id": "2026121612",
-   "run": "2026-12-16T12:00Z",
-   "decoder": "1.1",
-   "developing": 66,
-   "storms": [
-    {
-     "id": "04S",
-     "name": "BERTRAND",
-     "basin": "S",
-     "n": {
-      "ifs-ens": 47,
-      "aifs-ens": 47
-     },
-     "start": [
-      -21.44,
-      67.94
-     ],
-     "file": "runs/2026121612/04S.json",
-     "kb": 22,
-     "wx": "wx/2026121612/04S/meta.json"
-    },
-    {
-     "id": "07P",
-     "name": "YANI",
-     "basin": "P",
-     "n": {
-      "ifs-ens": 44,
-      "aifs-ens": 45
-     },
-     "start": [
-      -10.83,
-      -164.9
-     ],
-     "file": "runs/2026121612/07P.json",
-     "kb": 47,
-     "wx": "wx/2026121612/07P/meta.json"
-    }
-   ]
   }
  ],
  "status": {
-  "checked": "2026-12-20T12:32Z",
+  "checked": "2026-12-20T19:23Z",
   "ok": true,
-  "message": "Newest run 2026122000 processed",
-  "wx": "Weather maps for run 2026122000: 1 of 1 storms"
+  "message": "Newest run 2026122012 processed",
+  "wx": "Weather maps failed: weather download failed: 404 Client Error: Not Found for url: https://ecmwf-forecasts.s3.eu-central-1.amazonaws.com/20261220/12z/ifs/0p25/oper/20261220120000-0h-oper-fc.index"
  },
- "wx": {
-  "run": "2026122000",
-  "version": "1.0",
-  "base": "https://raw.githubusercontent.com/jsawle/elnino/lab-weather/"
- },
+ "wx": null,
  "credit": "Adapted from ECMWF tropical cyclone track forecasts by ECMWF, licensed under CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/"
 }
