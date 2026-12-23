@@ -1,8 +1,32 @@
 {
  "decoder": "1.1",
- "updated": "2026-12-22T10:25Z",
- "latest": "2026122200",
+ "updated": "2026-12-23T01:29Z",
+ "latest": "2026122212",
  "runs": [
+  {
+   "id": "2026122212",
+   "run": "2026-12-22T12:00Z",
+   "decoder": "1.1",
+   "developing": 63,
+   "storms": [
+    {
+     "id": "08P",
+     "name": "ZITA",
+     "basin": "P",
+     "n": {
+      "ifs-ens": 51,
+      "aifs-ens": 51
+     },
+     "start": [
+      -10.92,
+      -147.78
+     ],
+     "file": "runs/2026122212/08P.json",
+     "kb": 40,
+     "wx": "wx/2026122212/08P/meta.json"
+    }
+   ]
+  },
   {
    "id": "2026122200",
    "run": "2026-12-22T00:00Z",
@@ -85,23 +109,16 @@
    "decoder": "1.1",
    "developing": 61,
    "storms": []
-  },
-  {
-   "id": "2026121812",
-   "run": "2026-12-18T12:00Z",
-   "decoder": "1.1",
-   "developing": 54,
-   "storms": []
   }
  ],
  "status": {
-  "checked": "2026-12-22T10:25Z",
+  "checked": "2026-12-23T01:27Z",
   "ok": true,
-  "message": "Newest run 2026122200 processed",
-  "wx": "Weather maps for run 2026122200: 0 of 0 storms"
+  "message": "Newest run 2026122212 processed",
+  "wx": "Weather maps for run 2026122212: 1 of 1 storms"
  },
  "wx": {
-  "run": "2026122200",
+  "run": "2026122212",
   "version": "1.0",
   "base": "https://raw.githubusercontent.com/jsawle/elnino/lab-weather/"
  },
