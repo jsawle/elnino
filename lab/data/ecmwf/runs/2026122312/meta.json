@@ -1,0 +1,31 @@
+{
+ "run": "2026-12-23T12:00Z",
+ "decoder": "1.1",
+ "files": {
+  "ifs-ens": "https://data.ecmwf.int/forecasts/20261223/12z/ifs/0p25/enfo/20261223120000-360h-enfo-tf.bufr",
+  "aifs-ens": "https://data.ecmwf.int/forecasts/20261223/12z/aifs-ens/0p25/enfo/20261223120000-360h-enfo-tf.bufr"
+ },
+ "developing": 57,
+ "storms": [
+  {
+   "id": "08P",
+   "name": "ZITA",
+   "basin": "P",
+   "n": {
+    "ifs-ens": 51,
+    "aifs-ens": 51
+   },
+   "start": [
+    -13.21,
+    -149.18
+   ],
+   "file": "runs/2026122312/08P.json",
+   "kb": 33,
+   "wx": "wx/2026122312/08P/meta.json"
+  }
+ ],
+ "wx": {
+  "version": "1.0",
+  "storms": 1
+ }
+}
