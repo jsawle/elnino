@@ -1,0 +1,46 @@
+{
+ "run": "2026-12-25T12:00Z",
+ "decoder": "1.1",
+ "files": {
+  "ifs-ens": "https://data.ecmwf.int/forecasts/20261225/12z/ifs/0p25/enfo/20261225120000-360h-enfo-tf.bufr",
+  "aifs-ens": "https://data.ecmwf.int/forecasts/20261225/12z/aifs-ens/0p25/enfo/20261225120000-360h-enfo-tf.bufr"
+ },
+ "developing": 63,
+ "storms": [
+  {
+   "id": "04U",
+   "name": "04U",
+   "basin": "U",
+   "n": {
+    "ifs-ens": 51,
+    "aifs-ens": 51
+   },
+   "start": [
+    -10.93,
+    141.63
+   ],
+   "file": "runs/2026122512/04U.json",
+   "kb": 53,
+   "wx": "wx/2026122512/04U/meta.json"
+  },
+  {
+   "id": "08P",
+   "name": "ZITA",
+   "basin": "P",
+   "n": {
+    "ifs-ens": 2
+   },
+   "start": [
+    -15.7,
+    -149.1
+   ],
+   "file": "runs/2026122512/08P.json",
+   "kb": 0,
+   "wx": "wx/2026122512/08P/meta.json"
+  }
+ ],
+ "wx": {
+  "version": "1.0",
+  "storms": 2
+ }
+}
