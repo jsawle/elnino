@@ -1,8 +1,15 @@
 {
  "decoder": "1.1",
- "updated": "2026-12-29T07:19Z",
- "latest": "2026122900",
+ "updated": "2026-12-29T23:45Z",
+ "latest": "2026122912",
  "runs": [
+  {
+   "id": "2026122912",
+   "run": "2026-12-29T12:00Z",
+   "decoder": "1.1",
+   "developing": 57,
+   "storms": []
+  },
   {
    "id": "2026122900",
    "run": "2026-12-29T00:00Z",
@@ -119,55 +126,16 @@
      "wx": "wx/2026122600/04U/meta.json"
     }
    ]
-  },
-  {
-   "id": "2026122512",
-   "run": "2026-12-25T12:00Z",
-   "decoder": "1.1",
-   "developing": 63,
-   "storms": [
-    {
-     "id": "04U",
-     "name": "04U",
-     "basin": "U",
-     "n": {
-      "ifs-ens": 51,
-      "aifs-ens": 51
-     },
-     "start": [
-      -10.93,
-      141.63
-     ],
-     "file": "runs/2026122512/04U.json",
-     "kb": 53,
-     "wx": "wx/2026122512/04U/meta.json"
-    },
-    {
-     "id": "08P",
-     "name": "ZITA",
-     "basin": "P",
-     "n": {
-      "ifs-ens": 2
-     },
-     "start": [
-      -15.7,
-      -149.1
-     ],
-     "file": "runs/2026122512/08P.json",
-     "kb": 0,
-     "wx": "wx/2026122512/08P/meta.json"
-    }
-   ]
   }
  ],
  "status": {
-  "checked": "2026-12-29T07:19Z",
+  "checked": "2026-12-29T23:45Z",
   "ok": true,
-  "message": "Newest run 2026122900 processed",
-  "wx": "Weather maps for run 2026122900: 0 of 0 storms"
+  "message": "Newest run 2026122912 processed",
+  "wx": "Weather maps for run 2026122912: 0 of 0 storms"
  },
  "wx": {
-  "run": "2026122900",
+  "run": "2026122912",
   "version": "1.0",
   "base": "https://raw.githubusercontent.com/jsawle/elnino/lab-weather/"
  },
