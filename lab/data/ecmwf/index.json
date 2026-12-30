@@ -1,8 +1,15 @@
 {
  "decoder": "1.1",
- "updated": "2026-12-29T23:45Z",
- "latest": "2026122912",
+ "updated": "2026-12-30T17:06Z",
+ "latest": "2026123000",
  "runs": [
+  {
+   "id": "2026123000",
+   "run": "2026-12-30T00:00Z",
+   "decoder": "1.1",
+   "developing": 56,
+   "storms": []
+  },
   {
    "id": "2026122912",
    "run": "2026-12-29T12:00Z",
@@ -102,40 +109,16 @@
      "wx": "wx/2026122612/04U/meta.json"
     }
    ]
-  },
-  {
-   "id": "2026122600",
-   "run": "2026-12-26T00:00Z",
-   "decoder": "1.1",
-   "developing": 62,
-   "storms": [
-    {
-     "id": "04U",
-     "name": "04U",
-     "basin": "U",
-     "n": {
-      "ifs-ens": 51,
-      "aifs-ens": 51
-     },
-     "start": [
-      -11.08,
-      143.7
-     ],
-     "file": "runs/2026122600/04U.json",
-     "kb": 48,
-     "wx": "wx/2026122600/04U/meta.json"
-    }
-   ]
   }
  ],
  "status": {
-  "checked": "2026-12-29T23:45Z",
+  "checked": "2026-12-30T17:06Z",
   "ok": true,
-  "message": "Newest run 2026122912 processed",
-  "wx": "Weather maps for run 2026122912: 0 of 0 storms"
+  "message": "Newest run 2026123000 processed",
+  "wx": "Weather maps for run 2026123000: 0 of 0 storms"
  },
  "wx": {
-  "run": "2026122912",
+  "run": "2026123000",
   "version": "1.0",
   "base": "https://raw.githubusercontent.com/jsawle/elnino/lab-weather/"
  },
