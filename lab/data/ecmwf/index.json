@@ -1,8 +1,15 @@
 {
  "decoder": "1.1",
- "updated": "2027-01-01T07:08Z",
- "latest": "2027010100",
+ "updated": "2027-01-01T23:49Z",
+ "latest": "2027010112",
  "runs": [
+  {
+   "id": "2027010112",
+   "run": "2027-01-01T12:00Z",
+   "decoder": "1.1",
+   "developing": 57,
+   "storms": []
+  },
   {
    "id": "2027010100",
    "run": "2027-01-01T00:00Z",
@@ -51,23 +58,16 @@
    "decoder": "1.1",
    "developing": 58,
    "storms": []
-  },
-  {
-   "id": "2026122812",
-   "run": "2026-12-28T12:00Z",
-   "decoder": "1.1",
-   "developing": 56,
-   "storms": []
   }
  ],
  "status": {
-  "checked": "2027-01-01T07:08Z",
+  "checked": "2027-01-01T23:48Z",
   "ok": true,
-  "message": "Newest run 2027010100 processed",
-  "wx": "Weather maps for run 2027010100: 0 of 0 storms"
+  "message": "Newest run 2027010112 processed",
+  "wx": "Weather maps for run 2027010112: 0 of 0 storms"
  },
  "wx": {
-  "run": "2027010100",
+  "run": "2027010112",
   "version": "1.0",
   "base": "https://raw.githubusercontent.com/jsawle/elnino/lab-weather/"
  },
